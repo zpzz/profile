@@ -194,64 +194,67 @@ const projects = [
     "coverCaption": "电视网页预览 · 原创演示内容"
   },
   {
-    "id": "procurement",
+    "id": "llzh",
     "category": "fullstack",
-    "categoryLabel": "Web 前端 + Python 服务端",
-    "title": "AI 采购报价整理系统",
-    "subtitle": "把分散的报价，整理成有据可查的采购决策。",
-    "description": "面向采购与销售团队的报价工作台，将表格和文档中的报价整理为结构化明细，经人工核验后归档。前端负责导入预览、历史检索、返单比价和成本模拟，Python 服务端完成文件解析、校验、计算与 SQLite 存储，并提供可选的大模型兼容接口。",
+    "categoryLabel": "Web 工作台 · AI 标书",
+    "title": "小铃铛 · 智能投标",
+    "subtitle": "解析招标文件，分步生成专业标书。",
+    "description": "面向投标场景的智能标书工作台。首页汇总进行中项目、本月生成量、待审核标书与知识库；AI 写标书覆盖招标文件解析、目录与正文生成、技术偏离表与导出；配套标书审核、智能标讯与数据管理，把格式规范、知识沉淀和生成额度放在同一套流程里。",
     "tech": [
-      "Python / SQLite",
       "Web 工作台",
-      "可选 AI 接口"
+      "AI 写标书 / 审核",
+      "知识库与额度管理"
     ],
-    "cover": "assets/cases/procurement-dashboard.jpg",
+    "cover": "assets/cases/llzh-home-stack.png",
+    "coverCaption": "官网首页长图 · 产品定位与投标痛点破局",
     "coverMode": "single",
     "images": [
-      "assets/cases/procurement-dashboard.jpg",
-      "assets/cases/procurement-compare.jpg",
-      "assets/cases/procurement-costs.jpg"
+      "assets/cases/llzh-home-stack.png",
+      "assets/cases/llzh-landing.png",
+      "assets/cases/llzh-painpoints.png",
+      "assets/cases/llzh-dashboard.png",
+      "assets/cases/llzh-write.png"
     ],
     "captions": [
-      "真实运行工作台 · 54 条演示报价明细",
-      "返单比价 · 导入示例文件后的实际分析结果",
-      "成本模拟 · 折扣、税费与到货单位成本对比"
+      "官网首页长图 · 产品定位与投标痛点破局",
+      "产品首屏 · 专业标书与工作台入口",
+      "痛点破局 · 文件难读、风险难察、数据隐患、排版费时",
+      "工作台首页 · 项目概况、趋势与额度使用",
+      "AI 写标书 · 招标文件解析与分步编制"
     ],
     "video": "",
+    "demoUrl": "https://www.llzh.net/",
+    "imageGroups": [
+      { "label": "官网", "start": 0, "count": 3 },
+      { "label": "工作台", "start": 3, "count": 1 },
+      { "label": "写标书", "start": 4, "count": 1 }
+    ],
     "workflow": [
-      "导入报价",
-      "解析核验",
-      "历史比价",
-      "成本测算",
-      "确认归档"
+      "上传招标文件",
+      "解析与生成目录",
+      "生成正文 / 偏离表",
+      "审核导出",
+      "知识库沉淀"
     ],
     "features": [
       {
-        "title": "多格式导入与核验",
-        "text": "解析 CSV、XLSX 多工作表、TXT 和 DOCX，映射中英文表头；预览中修改数量、单价、税率及业务条款，检查缺失和异常。"
+        "title": "分步 AI 写标书",
+        "text": "从招标文件解析、生成目录与正文，到技术偏离表和导出，按货物 / 工程 / 服务类型推进。"
       },
       {
-        "title": "返单价格分析",
-        "text": "按客户或供应商隔离历史，结合 SKU、规格、币种、单位和税口径匹配，显示涨跌幅、历史区间与新增或待复核产品。"
+        "title": "工作台总览",
+        "text": "汇总进行中项目、本月生成标书、待审核数量与知识库规模，并展示近 15 天生成趋势。"
       },
       {
-        "title": "到货成本模拟",
-        "text": "同时比较多个方案的折扣、税额、运费和单位成本；同币种排序并计算节省金额，不自动假设汇率。"
+        "title": "额度与知识库",
+        "text": "跟踪 AI 写标书字数、投标检查次数与知识库空间，便于控制用量并复用历史材料。"
       },
       {
-        "title": "可追溯报价知识库",
-        "text": "按关键词、业务方、日期和币种筛选，保留报价编号与来源文件，支持明细去重、事务归档与 CSV 导出。"
-      },
-      {
-        "title": "本地检索与可选 AI",
-        "text": "离线助手检索历史并引用明细；配置兼容模型后可辅助文本提取和回答，解析结果仍可人工复核。"
-      },
-      {
-        "title": "前后端完整协作",
-        "text": "原生 Web 界面连接 Python HTTP API，由服务端统一处理导入、查询、计算与数据持久化，便于按业务继续扩展。"
+        "title": "审核与标讯",
+        "text": "配套标书审核、智能标讯与数据管理，把写稿、检查与信息跟踪放在同一产品里。"
       }
     ],
-    "note": "截图为本地真实运行界面，使用项目演示数据。本次未调用付费模型；AI 接口为可选能力。当前为单机工作台，未接入多用户审批、ERP 或自动收件。"
+    "note": "演示环境：https://www.llzh.net/ 。截图为线上产品界面。"
   },
   {
     "id": "cashier",
