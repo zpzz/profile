@@ -504,6 +504,8 @@ nav .nav-contact{padding:10px 15px;justify-content:space-between}
 .project-art.procurement{background:#dae8e4}
 .project-art.llzh{background:#e8f0fb}
 .project-art.llzh>img{object-fit:cover;object-position:top center;padding:0}
+.project-art.tripstar{background:#f3ebe3}
+.project-art.tripstar>img{object-fit:cover;object-position:top center;padding:0}
 .project-art.cashier{background:#e1eae2}
 .project-art.agriculture{background:#e8ead6}
 .project-art.rental{background:#dce7e8}

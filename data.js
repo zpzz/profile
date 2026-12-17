@@ -121,79 +121,6 @@ const projects = [
     "note": "演示环境可打开买家端首页；截图覆盖官网、买家端与运营后台。"
   },
   {
-    "id": "launcher",
-    "category": "fullstack",
-    "categoryLabel": "后台 + Web + Android",
-    "title": "星幕 TV · 多端桌面系统",
-    "subtitle": "在浏览器里编排，在电视上呈现。",
-    "description": "面向智能电视和 Android 机顶盒，将后台服务、Web 配置与 Android 桌面连接起来。通过网页编排频道、栏目与轮播，发布后由终端拉取配置、渲染和缓存。",
-    "tech": [
-      "Node.js",
-      "Web 配置",
-      "Kotlin / Compose"
-    ],
-    "cover": "assets/cases/launcher-preview.jpg",
-    "coverMode": "single",
-    "images": [
-      "assets/cases/launcher-android-series.jpg",
-      "assets/cases/launcher-android.jpg",
-      "assets/cases/launcher-android-grid.jpg",
-      "assets/cases/launcher-web-editor.jpg",
-      "assets/cases/launcher-web-banner.jpg",
-      "assets/cases/launcher-web-theme.jpg",
-      "assets/cases/launcher-web-versions.jpg",
-      "assets/cases/launcher-preview.jpg",
-      "assets/cases/launcher-web-movies.jpg",
-      "assets/cases/launcher-web-series.jpg"
-    ],
-    "captions": [
-      "Android 客户端 · 电视剧频道与海报分组布局",
-      "Android 客户端 · 应用首页与本机应用入口",
-      "Android 客户端 · 六列应用网格与多行滚动",
-      "Web 配置前端 · 频道编排、实时预览与海报属性",
-      "Web 配置前端 · Banner 内容、自动轮播与时间间隔",
-      "Web 配置前端 · 背景、文字与焦点主题色",
-      "Web 配置前端 · 发布版本与恢复草稿",
-      "电视网页预览 · 原创演示内容",
-      "电视网页预览 · 电影频道的轮播与竖版片单",
-      "电视网页预览 · 电视剧频道的分组与大卡布局"
-    ],
-    "video": "assets/videos/星幕Launcher.mp4",
-    "features": [
-      {
-        "title": "可视化配置",
-        "text": "品牌主题、频道排序、海报编排和轮播设置，在网页中完成并预览。"
-      },
-      {
-        "title": "发布与版本管理",
-        "text": "草稿、配置校验、版本发布及历史恢复，串起内容更新流程。"
-      },
-      {
-        "title": "Android 大屏体验",
-        "text": "Compose 桌面、遥控焦点、本机应用启动、配置刷新和离线缓存。"
-      }
-    ],
-    "note": "图片分别标注 Android 模拟器、Web 配置前端与电视网页预览；影视条目和数据用于功能演示。案例展示桌面、应用启动和配置分发链路，未接入正式影视内容播放。",
-    "imageGroups": [
-      {
-        "label": "Android 客户端",
-        "start": 0,
-        "count": 3
-      },
-      {
-        "label": "Web 配置前端",
-        "start": 3,
-        "count": 4
-      },
-      {
-        "label": "电视网页预览",
-        "start": 7,
-        "count": 3
-      }
-    ],
-    "coverCaption": "电视网页预览 · 原创演示内容"
-  },
-  {
     "id": "llzh",
     "category": "fullstack",
     "categoryLabel": "Web 工作台 · AI 标书",
@@ -205,19 +132,19 @@ const projects = [
       "AI 写标书 / 审核",
       "知识库与额度管理"
     ],
-    "cover": "assets/cases/llzh-home-stack.png",
-    "coverCaption": "官网首页长图 · 产品定位与投标痛点破局",
+    "cover": "assets/cases/llzh-landing.png",
+    "coverCaption": "产品首屏 · 专业标书与工作台入口",
     "coverMode": "single",
     "images": [
-      "assets/cases/llzh-home-stack.png",
       "assets/cases/llzh-landing.png",
+      "assets/cases/llzh-home-stack.png",
       "assets/cases/llzh-painpoints.png",
       "assets/cases/llzh-dashboard.png",
       "assets/cases/llzh-write.png"
     ],
     "captions": [
-      "官网首页长图 · 产品定位与投标痛点破局",
       "产品首屏 · 专业标书与工作台入口",
+      "官网首页长图 · 产品定位与投标痛点破局",
       "痛点破局 · 文件难读、风险难察、数据隐患、排版费时",
       "工作台首页 · 项目概况、趋势与额度使用",
       "AI 写标书 · 招标文件解析与分步编制"
@@ -255,6 +182,69 @@ const projects = [
       }
     ],
     "note": "演示环境：https://www.llzh.net/ 。截图为线上产品界面。"
+  },
+  {
+    "id": "tripstar",
+    "category": "fullstack",
+    "categoryLabel": "Vue 前端 + FastAPI · AI 多智能体",
+    "title": "VOYAGE · AI 旅行规划",
+    "subtitle": "把行程、预算和路线，一次写清楚。",
+    "description": "面向出行规划的 AI 文旅智能体。填写目的地、日期与偏好后，多智能体协作生成旅行计划：行程概览用景点卡片串起每日打卡点，地图绘制真实路线，每日行程覆盖交通住宿与景点安排，预算明细汇总门票餐饮住宿交通，天气信息按日展示，减少信息过载与决策疲劳。",
+    "tech": [
+      "Vue 3 / Ant Design Vue",
+      "FastAPI · 多智能体",
+      "高德 / Google 地图"
+    ],
+    "cover": "assets/cases/tripstar-cover.jpg",
+    "coverCaption": "产品首页 · VOYAGE 品牌首屏与开始定制入口",
+    "coverMode": "single",
+    "images": [
+      "assets/cases/tripstar-cover.jpg",
+      "assets/cases/tripstar-overview.png",
+      "assets/cases/tripstar-map.png",
+      "assets/cases/tripstar-daily.png",
+      "assets/cases/tripstar-budget.png",
+      "assets/cases/tripstar-weather.png"
+    ],
+    "captions": [
+      "产品首页 · VOYAGE 品牌首屏与开始定制入口",
+      "行程概览 · 多日景点卡片与焦点行程",
+      "景点地图 · 高德路线与编号打卡点",
+      "每日行程 · 交通住宿与景点安排",
+      "预算明细 · 分类花销与合计面板",
+      "天气信息 · 按日气温与风力湿度"
+    ],
+    "video": "",
+    "imageGroups": [
+      { "label": "首页", "start": 0, "count": 1 },
+      { "label": "行程", "start": 1, "count": 2 },
+      { "label": "明细", "start": 3, "count": 3 }
+    ],
+    "workflow": [
+      "填写目的地与偏好",
+      "多智能体生成行程",
+      "地图与每日安排核对",
+      "预算与天气确认"
+    ],
+    "features": [
+      {
+        "title": "行程概览与景点卡片",
+        "text": "生成后以景点卡片串联多日行程，焦点卡片突出当日核心打卡点与简介。"
+      },
+      {
+        "title": "地图路线可视化",
+        "text": "接入高德 / Google 地图，按经纬度绘制景点连线与编号标记，一眼预览路线。"
+      },
+      {
+        "title": "每日行程与预算",
+        "text": "按天整理交通、住宿与景点时长；预算面板汇总门票、餐饮、住宿与交通花销。"
+      },
+      {
+        "title": "天气与伴游问答",
+        "text": "按城市与日期展示气温风力；行程上下文支持追问票价、适宜性等细节。"
+      }
+    ],
+    "note": "截图来自本地产品界面（VOYAGE / TripStar）。完整体验需配置 LLM 与地图等 API Key。"
   },
   {
     "id": "cashier",
@@ -426,45 +416,6 @@ const projects = [
       }
     ],
     "note": "演示环境可直接打开管理台：http://118.25.145.193:8000/ 。与 Cocktail / 酒方 C 端共用同一套配方知识库能力。"
-  },
-  {
-    "id": "retro",
-    "category": "app",
-    "categoryLabel": "Android APP",
-    "title": "RetroLaunch · 游戏启动器",
-    "subtitle": "让掌机里的游戏，拥有自己的主场。",
-    "description": "为 Android 掌机打造的本地游戏库与启动入口。将散落的游戏文件整理为可浏览的资料库，结合元数据、搜索筛选与手柄操作，把选择游戏到交接模拟器的流程衔接起来。",
-    "tech": [
-      "Kotlin",
-      "Jetpack Compose",
-      "本地游戏库"
-    ],
-    "cover": "assets/cases/retro-01.jpg",
-    "coverMode": "single",
-    "images": [
-      "assets/cases/retro-01.jpg",
-      "assets/cases/retro-02.jpg"
-    ],
-    "captions": [
-      "游戏库界面 · 开发版演示数据",
-      "筛选界面 · 开发版演示数据"
-    ],
-    "video": "",
-    "features": [
-      {
-        "title": "本地游戏整理",
-        "text": "扫描游戏目录、解析元数据，将文件转成可以浏览的游戏库。"
-      },
-      {
-        "title": "掌机操作体验",
-        "text": "围绕手柄焦点、搜索与筛选设计导航，适合横屏设备。"
-      },
-      {
-        "title": "外部模拟器交接",
-        "text": "支持配置模拟器与启动参数，将游戏交给对应的外部应用。"
-      }
-    ],
-    "note": "截图为开发版真实界面，游戏资料为示例数据；用于说明本地媒体库与启动器开发能力，不提供游戏文件或模拟器下载。"
   },
   {
     "id": "furni",
